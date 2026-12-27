@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="escuro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- O próprio navegador garante a promessa: a página só fala com este endereço. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; img-src 'self' file: blob: data:; style-src 'self' file: 'unsafe-inline'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Cockpit de Carreira</title>
+<meta name="description" content="Painel privado da evolução profissional: entregas, provas, habilidades e o próximo nível.">
+<meta name="theme-color" content="#0a0b1a">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Cockpit de Carreira">
+<meta property="og:description" content="Painel privado da evolução profissional: entregas, provas, habilidades e o próximo nível.">
+<meta property="og:image" content="https://patrickcaramico.github.io/Cockpit_Carreira/icones/compartilhar.png">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icones/icone.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+<a class="pular" href="#tela" data-acao="ir-conteudo">Ir para o conteúdo</a>
+<header id="topo">
+  <a class="marca-app" href="#painel"><svg viewBox="0 0 32 32" aria-hidden="true"><g fill="none" stroke-width="3.6"><path d="M5.1 23.6A12 12 0 0 1 4.3 15.8" stroke="color-mix(in oklab, var(--roxo) 0%, var(--ciano))"/><path d="M5.0 13.8A12 12 0 0 1 10.2 8.0" stroke="color-mix(in oklab, var(--roxo) 25%, var(--ciano))"/><path d="M12.1 7.2A12 12 0 0 1 19.9 7.2" stroke="color-mix(in oklab, var(--roxo) 50%, var(--ciano))"/><path d="M21.8 8.0A12 12 0 0 1 27.0 13.8" stroke="color-mix(in oklab, var(--roxo) 75%, var(--ciano))"/><path d="M27.7 15.8A12 12 0 0 1 26.9 23.6" stroke="color-mix(in oklab, var(--roxo) 100%, var(--ciano))"/><path d="M16 18.5L21.2 13.8" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></g></svg><span>Cockpit</span></a>
+  <button type="button" id="versao" data-acao="versoes" data-foco="versoes" aria-haspopup="dialog"></button>
+  <div><button type="button" class="b-i" id="desfazer" data-acao="desfazer" aria-label="Desfazer a última ação" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7l-4.5 4.5L9 16M4.5 11.5H15a4.5 4.5 0 0 1 0 9h-2"/></svg></button>
+  <a class="b-i" id="ajustes" href="#ajustes" aria-label="Ajustes"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h8.5M17.5 7H20M4 17h2.5M11.5 17H20M15 4.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5M9 14.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5"/></svg></a></div>
+</header>
+<nav id="menu" aria-label="Principal"></nav>
+<main id="tela" tabindex="-1"></main>
+<div id="aviso" role="status" aria-live="polite"></div>
+<noscript><p>O Cockpit de Carreira precisa de JavaScript para funcionar. Nada é enviado para fora do seu navegador.</p></noscript>
+<script src="js/texto.js"></script>
+<script src="js/datas.js"></script>
+<script src="js/modelo.js"></script>
+<script src="js/habilidades.js"></script>
+<script src="js/registros.js"></script>
+<script src="js/perfil.js"></script>
+<script src="js/plano.js"></script>
+<script src="js/revisoes.js"></script>
+<script src="js/exemplos.js"></script>
+</body>
+</html>

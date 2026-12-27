@@ -1,0 +1,20 @@
+{
+  "name": "cockpit-carreira",
+  "version": "1.0.0",
+  "description": "Cockpit de Carreira: painel privado da evolução profissional, com registro de entregas, provas, matriz de habilidades e resumos, em HTML, CSS e JavaScript puro",
+  "private": true,
+  "license": "MIT",
+  "repository": "github:PatrickCaramico/Cockpit_Carreira",
+  "scripts": {
+    "test": "node --test testes/*.test.mjs",
+    "servir": "node ferramentas/servir.mjs",
+    "marca": "node ferramentas/marca.mjs",
+    "icones": "node ferramentas/icones.mjs",
+    "navegador": "playwright test",
+    "capturas": "node ferramentas/capturas.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "axe-core": "4.14.1"
+  }
+}
